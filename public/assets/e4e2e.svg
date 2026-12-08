@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="71" height="44" viewBox="0 0 71 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Component 1">
+<mask id="stroke0_0_321" fill="white">
+<path d="M0.631977 5.98392C-0.189931 2.97025 2.07874 0 5.20247 0H49C61.1503 0 71 9.84974 71 22C71 34.1503 61.1503 44 49 44H16.7961C13.374 44 10.3753 41.7096 9.47495 38.4081L0.631977 5.98392Z"/>
+</mask>
+<path id="bg" d="M16.7961 44H49C61.1503 44 71 34.1503 71 22C71 9.84974 61.1503 0 49 0H5.20247C2.07874 0 -0.189931 2.97025 0.631977 5.98392L9.47495 38.4081C10.3753 41.7096 13.374 44 16.7961 44Z" stroke-width="8" stroke="#DF0000" mask="url(#stroke0_0_321)"/>
+<g id="icon">
+<path id="Rectangle 4" d="M27.5 15.0623H45C49.1421 15.0623 52.5 18.4201 52.5 22.5623C52.5 26.7044 49.1421 30.0623 45 30.0623H33.75" stroke-width="4" stroke="#DF0000"/>
+<path id="Polygon 1" d="M18.5 15.0622L28.25 9V21.1244L18.5 15.0622Z" fill="#DF0000"/>
+</g>
+</g>
+</svg>
